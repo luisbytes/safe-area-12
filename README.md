@@ -24,6 +24,6 @@ pnpm build
 
 ### Screen Capture
 
-| Webview 147 | Webview 91 |
+| Webview 149 | Webview 91 |
 |---|---|
 | <img src="screenshots/one.png" alt="Screenshot 1" width="300" /> | <img src="screenshots/two.png" alt="Screenshot 2" width="300" /> |
