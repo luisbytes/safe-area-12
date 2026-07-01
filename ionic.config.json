@@ -1,0 +1,7 @@
+{
+  "name": "safe-area-12",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

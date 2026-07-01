@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Safe Area Bug</string>
+    <string name="title_activity_main">Safe Area Bug</string>
+    <string name="package_name">io.ionic.safearea</string>
+    <string name="custom_url_scheme">io.ionic.safearea</string>
+</resources>
